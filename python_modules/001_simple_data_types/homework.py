@@ -31,16 +31,16 @@
 # ============================================
 
 # Years
-current_year = 2023
-year_of_birth = 1988
+current_year = 2026
+year_of_birth = 1991
 
 # Secret code parts
 code_1 = "354"
 code_3 = 132
 
 # User info
-user_name = "John"
-user_surname = "Smith"
+user_name = "Mary"
+user_surname = "Gold"
 
 # Data for code_2
 x = 152
@@ -53,11 +53,22 @@ y = 132
 
 # 1. Calculate age
 
+age = current_year - year_of_birth
+# print(code_1)
 
 # 2. Calculate code_2
 
+code_2 = int((x % y * 13) ** 0.5)
+# print(code_2)
 
 # 3. Combine secret code (code_1 - code_2 - code_3)
 
+code = code_1 + "-" + str(code_2) + "-" + str(code_3)
+print(code)
 
 # 4. Print greeting message
+# Hello Mary Gold. You are 26 years old. Your secret code is 475-12-967.
+
+print("Hello " + user_name + " " + user_surname + ". You are " + str(age) +
+      " years old. Your secret code is " + code + ".")
+
